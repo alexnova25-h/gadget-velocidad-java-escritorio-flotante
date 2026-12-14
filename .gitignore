@@ -1,0 +1,10 @@
+﻿target/
+build_input/
+dist/
+dist_installer/
+*.class
+*.jar
+*.exe
+*.msi
+.nb-gradle/
+nbproject/private/
